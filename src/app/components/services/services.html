@@ -1,0 +1,15 @@
+<section class="services section">
+  <div class="container">
+    <div class="row g-4">
+      @for (item of items; track item.title) {
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card services__card h-100">
+            <span class="services__icon">{{ item.icon }}</span>
+            <h3 class="services__title">{{ item.title }}</h3>
+            <p class="services__desc">{{ item.description }}</p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

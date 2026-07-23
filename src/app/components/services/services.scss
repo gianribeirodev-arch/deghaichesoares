@@ -1,0 +1,36 @@
+.services {
+  padding-block: 3.5rem;
+}
+
+.services__card {
+  padding: 2rem 1.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.services__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-strong);
+}
+
+.services__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(114, 47, 55, 0.08);
+  font-size: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.services__title {
+  font-size: 1.15rem;
+  color: var(--wine-dark);
+  margin-bottom: 0.6rem;
+}
+
+.services__desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}

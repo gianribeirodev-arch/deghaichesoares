@@ -1,0 +1,49 @@
+.specialties {
+  background: var(--cream);
+}
+
+.specialties__card {
+  padding: 1.85rem 1.6rem;
+  border-top: 3px solid var(--gold);
+}
+
+.specialties__title {
+  font-size: 1.05rem;
+  color: var(--wine-dark);
+  margin-bottom: 0.9rem;
+}
+
+.specialties__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+
+  li {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    padding-left: 1rem;
+    position: relative;
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.55rem;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+  }
+}
+
+.specialties__link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--wine);
+
+  &:hover {
+    color: var(--gold);
+  }
+}
