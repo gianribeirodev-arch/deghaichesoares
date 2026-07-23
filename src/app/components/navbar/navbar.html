@@ -1,0 +1,29 @@
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="#top" class="navbar__logo" (click)="closeMenu()">
+      <span class="navbar__logo-main">Deghaiche & Soares</span>
+      <span class="navbar__logo-sub">Advocacia</span>
+    </a>
+
+    <nav class="navbar__links" [class.navbar__links--open]="menuOpen()">
+      @for (link of links; track link.href) {
+        <a [href]="link.href" (click)="closeMenu()">{{ link.label }}</a>
+      }
+      <button type="button" class="btn btn-primary navbar__cta" (click)="openContact()">
+        Falar com Advogado
+      </button>
+    </nav>
+
+    <button
+      type="button"
+      class="navbar__toggle"
+      [class.navbar__toggle--open]="menuOpen()"
+      (click)="toggleMenu()"
+      aria-label="Abrir menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>

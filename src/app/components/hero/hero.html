@@ -1,0 +1,30 @@
+<section id="top" class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <span class="eyebrow">Advocacia especializada</span>
+      <h1 class="hero__title">
+        Defendendo seus direitos com <span>excelência e dedicação</span>
+      </h1>
+      <p class="hero__lead">
+        Escritório de advocacia [Cidade/UF] especializado em oferecer soluções jurídicas
+        sólidas e personalizadas para pessoas físicas e empresas.
+      </p>
+
+      <div class="hero__actions">
+        <button type="button" class="btn btn-primary" (click)="openContact()">
+          Falar com Advogado
+        </button>
+        <a href="#areas" class="btn btn-outline hero__outline">Conhecer áreas de atuação</a>
+      </div>
+
+      <div class="hero__stats">
+        @for (stat of stats; track stat.label) {
+          <div class="hero__stat">
+            <strong>{{ stat.value }}</strong>
+            <span>{{ stat.label }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

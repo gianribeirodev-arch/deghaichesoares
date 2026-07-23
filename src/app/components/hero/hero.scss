@@ -1,0 +1,91 @@
+.hero {
+  background: var(--bg-dark);
+  color: var(--cream);
+  padding-block: 6rem 5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60% 60% at 85% 20%, rgba(197, 160, 89, 0.16), transparent 70%),
+    radial-gradient(50% 50% at 10% 90%, rgba(114, 47, 55, 0.35), transparent 70%);
+  pointer-events: none;
+}
+
+.hero__inner {
+  position: relative;
+}
+
+.hero__content {
+  max-width: 720px;
+}
+
+.hero__title {
+  font-size: clamp(2.25rem, 4.5vw, 3.4rem);
+  color: var(--cream);
+
+  span {
+    color: var(--gold);
+  }
+}
+
+.hero__lead {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+  color: rgba(245, 237, 228, 0.78);
+  max-width: 560px;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2.25rem;
+}
+
+.hero__outline {
+  color: var(--cream);
+}
+
+.hero__outline:hover {
+  color: var(--gold);
+}
+
+.hero__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  margin-top: 3.5rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid rgba(245, 237, 228, 0.14);
+}
+
+.hero__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+
+  strong {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--gold);
+  }
+
+  span {
+    font-size: 0.85rem;
+    color: rgba(245, 237, 228, 0.7);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-block: 3.5rem 3rem;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+}
