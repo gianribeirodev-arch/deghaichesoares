@@ -1,0 +1,31 @@
+<section id="depoimentos" class="testimonials section">
+  <div class="container">
+    <div class="section-header section-header--center">
+      <span class="eyebrow">Depoimentos</span>
+      <h2 class="section-title section-title--center">
+        Experiências reais de quem confiou no nosso trabalho
+      </h2>
+    </div>
+
+    <div class="row g-4">
+      @for (item of items; track item.name + item.case) {
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card testimonials__card h-100">
+            <span class="testimonials__stars">★★★★★</span>
+            <p class="testimonials__quote">{{ item.quote }}</p>
+            <div class="testimonials__author">
+              <strong>{{ item.name }}</strong>
+              <span>{{ item.case }}</span>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+
+    <div class="testimonials__cta">
+      <button type="button" class="btn btn-wine" (click)="openContact()">
+        Falar com Advogado
+      </button>
+    </div>
+  </div>
+</section>

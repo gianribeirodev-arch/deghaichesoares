@@ -1,0 +1,34 @@
+.why-choose__title {
+  color: var(--cream);
+  margin-top: 0.25rem;
+}
+
+.why-choose__item {
+  display: flex;
+  gap: 0.9rem;
+  height: 100%;
+}
+
+.why-choose__check {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(197, 160, 89, 0.14);
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.why-choose__item-title {
+  font-size: 1.02rem;
+  color: var(--cream);
+  margin-bottom: 0.4rem;
+}
+
+.why-choose__item-desc {
+  font-size: 0.9rem;
+  color: rgba(245, 237, 228, 0.68);
+}

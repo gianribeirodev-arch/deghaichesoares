@@ -1,0 +1,97 @@
+.contact-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(26, 18, 16, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.contact-modal {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  padding: 2.5rem 2rem 2rem;
+}
+
+.contact-modal__close {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--text-muted);
+}
+
+.contact-modal__title {
+  margin-top: 0.5rem;
+  font-size: 1.4rem;
+  color: var(--wine-dark);
+}
+
+.contact-modal__lead {
+  margin-top: 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.contact-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--wine-dark);
+  }
+
+  input,
+  textarea {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.65rem 0.85rem;
+    border-radius: 8px;
+    border: 1px solid rgba(74, 28, 34, 0.2);
+    resize: vertical;
+
+    &:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+  }
+}
+
+.contact-modal__submit {
+  margin-top: 0.5rem;
+}
+
+.contact-modal__success {
+  text-align: center;
+  padding-block: 1rem;
+}
+
+.contact-modal__success-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(197, 160, 89, 0.15);
+  color: var(--gold);
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.contact-modal__success .btn {
+  margin-top: 1.5rem;
+}

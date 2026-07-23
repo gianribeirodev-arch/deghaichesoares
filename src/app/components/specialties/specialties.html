@@ -1,0 +1,30 @@
+<section id="areas" class="specialties section">
+  <div class="container">
+    <div class="section-header section-header--center">
+      <span class="eyebrow">Áreas de atuação</span>
+      <h2 class="section-title section-title--center">
+        Como nossos advogados especialistas podem te ajudar
+      </h2>
+      <p class="section-lead">
+        Atuação consultiva e contenciosa em diversas frentes do Direito, sempre com atenção
+        próxima a cada cliente.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      @for (area of areas; track area.title) {
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card specialties__card h-100">
+            <h3 class="specialties__title">{{ area.title }}</h3>
+            <ul class="specialties__list">
+              @for (item of area.items; track item) {
+                <li>{{ item }}</li>
+              }
+            </ul>
+            <a href="#contato" class="specialties__link">Saiba mais »</a>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

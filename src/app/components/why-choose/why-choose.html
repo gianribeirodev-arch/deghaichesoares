@@ -1,0 +1,32 @@
+<section class="why-choose section section--dark">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-12 col-lg-5">
+        <span class="eyebrow">Por que nos escolher</span>
+        <h2 class="section-title why-choose__title">
+          Compromisso real com o resultado do seu caso
+        </h2>
+        <p class="section-lead">
+          Unimos rigor técnico e proximidade humana para conduzir cada processo com a
+          seriedade que ele merece.
+        </p>
+      </div>
+
+      <div class="col-12 col-lg-7">
+        <div class="row g-4">
+          @for (reason of reasons; track reason.title) {
+            <div class="col-12 col-md-6">
+              <div class="why-choose__item">
+                <span class="why-choose__check">✓</span>
+                <div>
+                  <h3 class="why-choose__item-title">{{ reason.title }}</h3>
+                  <p class="why-choose__item-desc">{{ reason.description }}</p>
+                </div>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

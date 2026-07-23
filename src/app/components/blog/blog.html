@@ -1,0 +1,27 @@
+<section id="blog" class="blog section">
+  <div class="container">
+    <div class="section-header section-header--center">
+      <span class="eyebrow">Blog</span>
+      <h2 class="section-title section-title--center">Conteúdo para te ajudar a entender seus direitos</h2>
+    </div>
+
+    <div class="row g-4">
+      @for (post of posts; track post.title) {
+        <div class="col-12 col-sm-6 col-lg-4">
+          <a href="#blog" class="card blog__card h-100">
+            <div class="blog__thumb"></div>
+            <div class="blog__body">
+              <span class="blog__tag">{{ post.tag }}</span>
+              <h3 class="blog__title">{{ post.title }}</h3>
+              <span class="blog__link">Saiba mais »</span>
+            </div>
+          </a>
+        </div>
+      }
+    </div>
+
+    <div class="blog__more">
+      <a href="#blog" class="btn btn-outline">Ver mais artigos</a>
+    </div>
+  </div>
+</section>

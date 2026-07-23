@@ -1,0 +1,52 @@
+.blog {
+  background: var(--cream);
+}
+
+.blog__card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.blog__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-strong);
+}
+
+.blog__thumb {
+  height: 150px;
+  background: linear-gradient(135deg, var(--salmon), var(--wine));
+}
+
+.blog__body {
+  padding: 1.5rem;
+}
+
+.blog__tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.blog__title {
+  margin-top: 0.6rem;
+  font-size: 1.05rem;
+  color: var(--wine-dark);
+}
+
+.blog__link {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--wine);
+}
+
+.blog__more {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
