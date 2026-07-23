@@ -1,0 +1,56 @@
+.about__card {
+  padding: 2.25rem 2rem;
+  text-align: center;
+}
+
+.about__avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin-inline: auto 1rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--wine), var(--wine-dark));
+  color: var(--gold-light);
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.about__name {
+  font-size: 1.15rem;
+  color: var(--wine-dark);
+}
+
+.about__role {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+.about__bio {
+  margin-top: 1rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.about__cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.about__cta-btn {
+  color: var(--wine);
+}
+
+.about__cta-btn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}

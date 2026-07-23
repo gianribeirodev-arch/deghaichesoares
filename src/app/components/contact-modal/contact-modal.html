@@ -1,0 +1,48 @@
+@if (contactModal.isOpen()) {
+  <div class="contact-modal__backdrop" (click)="close()">
+    <div class="contact-modal card" (click)="$event.stopPropagation()">
+      <button type="button" class="contact-modal__close" (click)="close()" aria-label="Fechar">
+        ×
+      </button>
+
+      @if (!submitted()) {
+        <span class="eyebrow">Fale conosco</span>
+        <h3 class="contact-modal__title">Vamos conversar sobre o seu caso</h3>
+        <p class="contact-modal__lead">Preencha os dados abaixo e entraremos em contato.</p>
+
+        <form class="contact-modal__form" (submit)="$event.preventDefault(); submit()">
+          <label>
+            Nome
+            <input type="text" name="name" [(ngModel)]="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" [(ngModel)]="email" />
+          </label>
+          <label>
+            WhatsApp
+            <input type="tel" name="whatsapp" [(ngModel)]="whatsapp" required />
+          </label>
+          <label>
+            Mensagem
+            <textarea name="message" rows="3" [(ngModel)]="message"></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary contact-modal__submit">
+            Iniciar conversa
+          </button>
+        </form>
+      } @else {
+        <div class="contact-modal__success">
+          <span class="contact-modal__success-icon">✓</span>
+          <h3 class="contact-modal__title">Mensagem enviada!</h3>
+          <p class="contact-modal__lead">
+            Obrigado, {{ name }}. Nossa equipe vai entrar em contato em breve pelo WhatsApp
+            informado.
+          </p>
+          <button type="button" class="btn btn-outline" (click)="close()">Fechar</button>
+        </div>
+      }
+    </div>
+  </div>
+}
